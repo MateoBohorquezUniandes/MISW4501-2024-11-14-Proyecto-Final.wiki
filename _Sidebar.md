@@ -7,6 +7,6 @@
 
 **Semana 1**
 
-1. [**Acta de Constitución del Proyecto**](https://github.com/MateoBohorquezUniandes/MISW4501-2024-11-14-Proyecto-Final/files/14078286/Acta.de.Constitucion.docx)
+1. [**Acta de Constitución**]()
 2. [**Epicas y Features**]()
 
