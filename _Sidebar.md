@@ -7,6 +7,6 @@
 
 **Semana 1**
 
-1. [**Acta de Constitución**](./Acta-de-Constitucion)
+1. [**Acta de Constitución**](./Acta-de-Constitución)
 2. [**Epicas y Features**](./Epicas-y-Features)
 
