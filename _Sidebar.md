@@ -15,4 +15,4 @@
 1. [Documento de Alcance](./Documento-de-Alcance)
 2. [Hoja de Trabajo](./Hoja-de-Trabajo)
 3. [Estrategia de Pruebas](./Estrategia-de-Pruebas)
-4. [Visión de Arquitectura](Vision-de-Aqrquitectura)
+4. [Visión de Arquitectura](Vision-de-Arquitectura)
