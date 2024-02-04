@@ -1,5 +1,5 @@
 ## Hoja de trabajo
-A continución encontrarás un documento donde se describen los siguientes puntos:
+A continuación encontrarás un documento donde se describen los siguientes puntos:
 1. Objetivos del negocio 
 2. Restricciones del negocio 
 3. Restricciones de tecnología 
