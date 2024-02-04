@@ -16,4 +16,4 @@ Como parte del esfuerzo para el diseño y construcción de la arquitectura del P
 
 En el siguiente enlace se encuentra el detalle de la estrategia de pruebas:
 
-* (Estrategia de Pruebas)[https://uniandes-my.sharepoint.com/:b:/g/personal/s_cortes_uniandes_edu_co/EU7W1NzSEN9IhlxIG8P4i4kByxw7xWWdG8DKPjHXTUfi0g?e=mdTwqa]
+* [Estrategia de Pruebas](https://uniandes-my.sharepoint.com/:b:/g/personal/s_cortes_uniandes_edu_co/EU7W1NzSEN9IhlxIG8P4i4kByxw7xWWdG8DKPjHXTUfi0g?e=mdTwqa)
