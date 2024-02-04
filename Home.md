@@ -1,6 +1,3 @@
-Welcome to the MISW4501-2024-11-14-Proyecto-Final wiki!
-
-
 ## Equipo 14
 
 ### Integrantes
