@@ -16,3 +16,10 @@
 2. [Hoja de Trabajo](./Hoja-de-Trabajo)
 3. [Estrategia de Pruebas](./Estrategia-de-Pruebas)
 4. [Visión de Arquitectura](Vision-de-Arquitectura)
+
+**Semana 3**
+ 
+1. [Hoja de Trabajo Escenarios de Calidad](./Hoja-de-Trabajo-Escenarios-de-Calidad)
+2. [Documento con Historias de Usuario](./Documento-con-Historias-de-Usuario)
+3. [Estrategia de Pruebas V2](./Estrategia-de-Pruebas-V2)
+4. [Definición de Frameworks y Ambientes](Definición-de-Frameworks-y-Ambientes)
