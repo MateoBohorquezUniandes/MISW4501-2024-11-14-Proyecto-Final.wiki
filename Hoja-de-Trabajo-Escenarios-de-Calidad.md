@@ -1,0 +1,1 @@
+Se incluyen al menos dos escenarios de calidad por cada requisito definido (20 puntos)
