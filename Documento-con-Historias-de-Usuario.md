@@ -1,13 +1,14 @@
-# Historias de Usuario Funcional (Alto Nivel)
+### Historias de Usuario Funcional (Alto Nivel)
 
 
 
 
-# Historias de Usuario Arquitectura (Detalladas)
+
+### Historias de Usuario Arquitectura (Detalladas)
 
 
 
-# Estimación de la velocidad/semana del equipo
+### Estimación de la velocidad/semana del equipo
 
 a. Se incluyen las historias de usuario web y móvil para el proyecto (15puntos)
 b. Se detallan las historias de arquitectura (15 puntos)
