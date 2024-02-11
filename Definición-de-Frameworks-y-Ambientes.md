@@ -16,6 +16,17 @@ A continuación, se presentan las decisiones de diseño relacionadas a los frame
 * **Framework**: Flask
 * **Lenguaje de programación**: Python 3.X
 
+### Pruebas
+
+
+* **Pruebas Unitarias **: PyTest (backend), jUnit (móvil), Jasmine (web)
+    * **Lenguaje de programación**: Python 3.X, Kotlin, TypeScript
+
+* **Pruebas Integración**: Postman Test Scripts, Cypress (componentes)
+
+* **Pruebas Sistema**: Cypress
+    * **Lenguaje de programación**: TypeScript
+
 ### Definición del Ambiente Cloud
 
 * **Cloud Service Provider**: Google Cloud Services
