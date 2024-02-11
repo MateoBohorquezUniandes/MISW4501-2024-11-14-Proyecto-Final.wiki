@@ -1,12 +1,15 @@
-# Framework de Pruebas
+### Framework de Pruebas
+Santiago**
 
 
+### Framework Componente Web
+* Angular
+* Lenguaje de programación TypeScript
 
-# Framework Componente Web
+### Framework Componente Móvil
+* Kotlin
+* Android
 
-
-# Framework Componente Móvil
-
-
-# Definición del Ambiente Cloud
+### Definición del Ambiente Cloud
+* GCP 
 
