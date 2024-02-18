@@ -28,3 +28,4 @@
  
 1. [Modelos de Arquitectura y Diseño Detallado](./Modelos-de-Arquitectura-y-Diseño-Detallado)
 2. [Propuesta Experimentos de Arquitectura](./Propuesta-Experimentos-de-Arquitectura)
+3. [Estrategia de Pruebas V2](./Estrategia-de-Pruebas-V2)
