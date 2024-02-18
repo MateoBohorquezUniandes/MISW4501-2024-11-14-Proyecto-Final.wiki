@@ -9,7 +9,7 @@ Como parte del esfuerzo para el diseño y construcción de la arquitectura del P
 
 ## Modificaciones
 
-Respecto a la entrega de la semana anterior, se modificaron los siguientes elementos:
+Respecto a la entrega de la semana 2, se modificaron los siguientes elementos:
 
 1. Se especifica el porcentaje de cobertura de las pruebas de coverage (unitarias)
 2. Se especifican las pruebas de internacionalización dentro de las pruebas de componentes
