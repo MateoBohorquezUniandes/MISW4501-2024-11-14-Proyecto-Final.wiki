@@ -26,6 +26,5 @@
 
 **Semana 4**
  
-1. [Hoja de Trabajo Modelos de Arquitectura](./Hoja-de-Trabajo-Modelos-de-Arquitectura)
-2. [Hoja de Trabajo Diseño detallado de Arquitectura](./Hoja-de-Trabajo-Diseño-detallado-de-Arquitectura)
+1. [Hoja de Trabajo Diseño detallado de Arquitectura](./Hoja-de-Trabajo-Diseño-detallado-de-Arquitectura)
 3. [Propuesta Experimentos de Arquitectura](./Propuesta-Experimentos-de-Arquitectura)
