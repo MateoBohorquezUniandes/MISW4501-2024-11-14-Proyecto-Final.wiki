@@ -23,3 +23,9 @@
 2. [Documento con Historias de Usuario](./Documento-con-Historias-de-Usuario)
 3. [Estrategia de Pruebas V2](./Estrategia-de-Pruebas-V2)
 4. [Definición de Frameworks y Ambientes](Definición-de-Frameworks-y-Ambientes)
+
+**Semana 4**
+ 
+1. [Hoja de Trabajo Modelos de Arquitectura](./Hoja-de-Trabajo-Modelos-de-Arquitectura)
+2. [Hoja de Trabajo Diseño detallado de Arquitectura](./Hoja-de-Trabajo-Diseño-detallado-de-Arquitectura)
+3. [Propuesta Experimentos de Arquitectura](./Propuesta-Experimentos-de-Arquitectura)
