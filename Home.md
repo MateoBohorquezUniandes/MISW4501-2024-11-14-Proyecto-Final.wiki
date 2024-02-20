@@ -14,8 +14,8 @@
 
 ### Reuniones Semanales
 
-* Se realizará una reunión para la planeación de las actividades semanales. Dicha reunión será realizada los días **Sábado a las 10 am**. En caso de no poder asistir se notificará de manera oportuna a los compañeros del equipo.
-* Se realizará una reunión para el seguimiento del avance de los entregables de la semana. Dicha reunión será realizada los días **Jueves a las 7 pm**. En caso de no poder asistir se notificará de manera oportuna a los compañeros del equipo.
+* Se realizará una reunión para la planeación de las actividades semanales. Dicha reunión será realizada el **Domingo a las 10 am**. En caso de no poder asistir se notificará de manera oportuna a los compañeros del equipo.
+* Se realizará una reunión para el seguimiento del avance de los entregables de la semana. Dicha reunión será realizada el **Jueves a las 7 pm**. En caso de no poder asistir se notificará de manera oportuna a los compañeros del equipo.
 
 ### Dinámica de Trabajo
 
