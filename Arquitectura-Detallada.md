@@ -24,4 +24,4 @@ Respecto a la entrega de la semana 2, se modificaron los siguientes elementos:
 
 En el siguiente enlace se encuentra el detalle de la arquitectura:
 
-* [Arquitectura Detallada](https://uniandes-my.sharepoint.com/:p:/g/personal/s_cortes_uniandes_edu_co/EX22pNNDsOdKrIzgyDi7Qc8BkyILcTrv61CkAsLrC31-wQ?e=BGrQY3)
+* [Arquitectura Detallada](https://uniandes-my.sharepoint.com/:b:/g/personal/s_cortes_uniandes_edu_co/ETvGEu8sgIlIsT0sjorCMSIBl-Z4K3wago12CnMj79DW6w?e=yq74td)
