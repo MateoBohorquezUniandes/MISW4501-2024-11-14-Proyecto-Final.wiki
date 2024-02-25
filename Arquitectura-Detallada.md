@@ -18,7 +18,7 @@ Respecto a la entrega de la semana 2, se modificaron los siguientes elementos:
 
 | Versión | Fecha  |
 | ------- | ------ |
-| v1.0.1  | 25 Feb |
+| v2.0.0  | 25 Feb |
 
 ## Documento
 
