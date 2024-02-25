@@ -29,3 +29,11 @@
 1. [Modelos de Arquitectura y Diseño Detallado](./Modelos-de-Arquitectura-y-Diseño-Detallado)
 2. [Propuesta Experimentos de Arquitectura](./Propuesta-Experimentos-de-Arquitectura)
 3. [Estrategia de Pruebas V2](./Estrategia-de-Pruebas-V2)
+
+
+**Semana 5**
+ 
+1. [Arquitectura Detallada](./Arquitectura-Detallada)
+2. [Patrones de diseño detallado](./Patrones-de-diseño-detallado)
+2. [Diseño Final de Experimentos](./Diseño-Final-de-Experimentos)
+3. [Estrategia de Pruebas V2](./Estrategia-de-Pruebas-V2)
