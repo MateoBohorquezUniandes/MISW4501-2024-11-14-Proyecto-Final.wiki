@@ -37,3 +37,7 @@
 2. [Patrones de diseño detallado](./Patrones-de-diseño-detallado)
 2. [Diseño Final de Experimentos](./Diseño-Final-de-Experimentos)
 3. [Estrategia de Pruebas V2](https://github.com/MateoBohorquezUniandes/MISW4501-2024-11-14-Proyecto-Final/wiki/Estrategia-de-Pruebas-V2)
+
+**Otros Recursos**
+[Coleccion de Postman](Coleccion-Postman)
+
